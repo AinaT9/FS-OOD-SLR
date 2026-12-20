@@ -17,13 +17,20 @@ The `othertables/` directory contains the original CSV exports collected from th
 
 ### Included Databases
 
-| File | Description |
-| --- | --- |
-| `ACM.csv` | Records exported from ACM Digital Library |
-| `IEEE.csv` | Records exported from IEEE Xplore |
-| `SCOPUS.csv` | Records exported from Scopus |
-| `SPRINGER.csv` | Records exported from Springer |
-| `WOS.csv` | Records exported from Web of Science |
+## Search details
+All database searches were conducted in **September 2026**.
+
+| Database | Date of search | Export file |
+|---|---|---|---|
+| ACM Digital Library | September 2026 |othertables/ACM.csv |
+| IEEE Xplore | September 2026 | othertables/IEEE.csv |
+| Scopus | September 2026 | othertables/SCOPUS.csv |
+| SpringerLink | September 2026 | othertables/SPRINGER.csv |
+| Web of Science | September 2026 | othertables/WOS.csv |
+
 
 These tables preserve the original metadata retrieved from each source database.
+## Website snapshot
+- Live site: https://ainat9.github.io/FS-OOD-SLR/
+- Archived copy (Wayback Machine, captured 2026-12-21): [<archived URL>](https://web.archive.org/web/20261220214236/https://ainat9.github.io/FS-OOD-SLR/)
 
