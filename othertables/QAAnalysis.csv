@@ -97,3 +97,18 @@ Unified Entropy Optimization for Open-Set Test-Time Adaptation,1,"0,5","0,5",1,1
 Unified Out-Of-Distribution Detection: A Model-Specific Perspective,1,"0,5",1,1,1,"0,5",5
 Unveiling the unseen: novel strategies for object detection beyond known distributions,1,"0,5","0,5",1,1,1,5
 your data is not perfect: towards cross-domain out-of-distribution detection in class-imbalanced data,1,"0,5","0,5",1,1,"0,5","4,5"
+Out-of-Distribution Generalization and Detection With Limited Source Data,1,1,"0,5",1,1,"0,5",5
+DCM: Robust out-of-distribution detection via Deep Class Medoids,"0,5",1,0,1,1,"0,5",4
+Learning from Unknown for Open-Set Test-Time Adaptation,"0,5",1,"0,5","0,5",1,1,"4,5"
+Memuni: Memory-Enhanced Unified Entropy for Batch-Robust Open-Set Test-Time Adaptation,0,"0,5","0,5","0,5","0,5","0,5","2,5"
+"Failure Detection in Image Segmentation Under
+Conditions of Semantic and Covariate Shifts",1,1,1,1,"0,5",1,"5,5"
+Exploring Dualistic Meta-Learning to Enhance Domain Generalization in Open Set Scenarios,1,1,"0,5",1,1,1,"5,5"
+Generalization-Enhanced Out-of-Distribution Detection via Explicit Spatial Alignment,"0,5",1,"0,5",1,"0,5","0,5",4
+Out-of-Distribution Detection in Medical Imaging Benchmarks using Concentration-Free Density Estimation,0,1,1,"0,5","0,5",1,4
+A Unified Uncertainty-Informed Approach for Risk Management of Deep Learning Models in the Open World,"0,5",1,1,"0,5",0,1,4
+Hierarchical Prompt-Aware Zero-Shot Out-of-Distribution Detection,"0,5",1,"0,5","0,5",0,"0,5",3
+Out-of-Distribution Semantic Segmentation With Disentangled and Calibrated Representation,0,1,"0,5",1,1,1,"4,5"
+Reliable Uncertainty Estimation via Discriminative Feature Learning for Evidential Deep Classification,0,,"0,5","0,5","0,5","0,5",2
+Robust Distribution Modeling for Out-of-Distribution Detection,"0,5",1,"0,5",1,1,1,5
+Mitigating Label Noise using Prompt-Based Hyperbolic Meta-Learning in Open-Set Domain Generalization,1,1,"0,5",1,"0,5",1,5
