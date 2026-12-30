@@ -44,7 +44,7 @@ Learning class and domain augmentations for single-source open-DG,1,"0,5","0,5",
 Leveraging Registers in Vision Transformers for Robust Adaptation,1,"0,5","0,5",1,1,"0,5","4,5"
 MADOD: Generalizing OOD Detection to Unseen Domains via G-Invariance Meta-Learning,1,1,"0,5",1,1,1,"5,5"
 Mitigating covariance overfitting in out-of-distribution detection through intrinsic parameter learning,1,1,1,1,1,1,6
-Mitigating Distributional Shift in Semantic Segmentation via Uncertainty Estimation From Unlabeled Data,1,1,1,1,,"0,5","4,5"
+Mitigating Distributional Shift in Semantic Segmentation via Uncertainty Estimation From Unlabeled Data,1,1,1,1,1,"0,5","4,5"
 Multiple Class Novelty Detection Under Data Distribution Shift,1,1,1,1,1,"0,5","5,5"
 NEURON ACTIVATION COVERAGE: RETHINKING OUT-OF-DISTRIBUTION DETECTION AND GENERALIZATION,1,"0,5","0,5",1,1,1,5
 On the robustness of open-world test-time training: Self-training with dynamic prototype expansion,1,1,1,1,1,1,6
@@ -107,8 +107,7 @@ Exploring Dualistic Meta-Learning to Enhance Domain Generalization in Open Set S
 Generalization-Enhanced Out-of-Distribution Detection via Explicit Spatial Alignment,"0,5",1,"0,5",1,"0,5","0,5",4
 Out-of-Distribution Detection in Medical Imaging Benchmarks using Concentration-Free Density Estimation,0,1,1,"0,5","0,5",1,4
 A Unified Uncertainty-Informed Approach for Risk Management of Deep Learning Models in the Open World,"0,5",1,1,"0,5",0,1,4
-Hierarchical Prompt-Aware Zero-Shot Out-of-Distribution Detection,"0,5",1,"0,5","0,5",0,"0,5",3
 Out-of-Distribution Semantic Segmentation With Disentangled and Calibrated Representation,0,1,"0,5",1,1,1,"4,5"
-Reliable Uncertainty Estimation via Discriminative Feature Learning for Evidential Deep Classification,0,,"0,5","0,5","0,5","0,5",2
+Reliable Uncertainty Estimation via Discriminative Feature Learning for Evidential Deep Classification,"0,5","0,5","0,5","0,5","0,5","0,5",2
 Robust Distribution Modeling for Out-of-Distribution Detection,"0,5",1,"0,5",1,1,1,5
 Mitigating Label Noise using Prompt-Based Hyperbolic Meta-Learning in Open-Set Domain Generalization,1,1,"0,5",1,"0,5",1,5
