@@ -1,0 +1,13 @@
+{
+  "title": "Towards Full-Spectrum Out-of-Distribution: Data Repository for a Systematic Literature Review",
+  "upload_type": "dataset",
+  "description": "Database exports (ACM, IEEE Xplore, Scopus, SpringerLink, Web of Science), extracted tables, coding sheets and a snapshot of the companion website (https://ainat9.github.io/FS-OOD-SLR/) for the SLR 'Towards Full-Spectrum Out-of-Distribution...'. Searches conducted on YYYY-MM-DD.",
+  "creators": [
+    {"name": "Surname, Aina", "affiliation": "Your university", "orcid": "0000-0000-0000-0000"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["out-of-distribution detection", "systematic literature review", "dataset"],
+  "related_identifiers": [
+    {"identifier": "https://ainat9.github.io/FS-OOD-SLR/", "relation": "isSupplementTo", "resource_type": "other"}
+  ]
+}
